@@ -1,0 +1,40 @@
+{
+  "id": "./",
+  "name": "StockSolver",
+  "short_name": "StockSolver",
+  "description": "StockSolver is inventory and sales software for shops, wholesalers and distributors in Nigeria. Track stock, sales, customer debts and receipts, online or offline.",
+  "lang": "en-NG",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1f4b",
+  "theme_color": "#0f1f4b",
+  "categories": [
+    "business",
+    "productivity",
+    "finance"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
