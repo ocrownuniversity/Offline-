@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://stockpilot1.com.ng/sitemap.xml
